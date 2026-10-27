@@ -10,9 +10,11 @@ Branch: `codex/privacy-deploy-diagnostics` | Delivery: ask-on-risk | Runner: npm
 - S5: "si quieres nos conectamos por ssh" Treat SSH as optional; do not connect until destination, operation, and credential/session are explicitly authorized.
 
 ## Tasks
-- T1 [S1] inline | pending | commit: pending
+- T1 [S1] inline | complete | commit: `9033143`
 - T2 [S2-S5] inline investigation | pending production evidence | commit: n/a
 
 ## Log
 - L1 (2026-10-26): "vamos a agrega la politica de privacidad a los links, para pautar en linkdlen entonces requiere de la politica de privacidad. y cuando se despliga no se porque se solapa y cuando hago push se elimna la conexion hacia el zoho y tambien se borra el icono de la pestaña y se vuelve a lo del vercel si quieres nos conectamos por ssh"
 - L2 (2026-10-26): Git worktree was clean at start. The footer privacy link is `#`; registration policy labels are plain spans. `app/icon.png` already contains the AND mark. Deploy copies `/home/ubuntu/app/.env.front` into frontend `.env`; production file contents and deployed behavior have not been inspected. CodeGraph initialization was unavailable because `gentle-ai` is not installed in PATH. Engram mirror pending because memory tools are unavailable in this session.
+- L3 (2026-10-26): T1: Published a dedicated HTML page with the full PDF-extracted policy text and an unchanged downloadable PDF. SHA-256 matched the supplied PDF; all five extracted pages matched the HTML source data. Local browser rendered `/politica-de-privacidad`, and the registration privacy link was present without toggling consent. `npx tsc --noEmit` passed; focused lint passed with two pre-existing image warnings; full lint failed on pre-existing errors elsewhere. No deterministic test runner exists for this static route, so RED/GREEN was not applicable. `git diff --check` passed. Work-unit commit: `9033143`. Native RDD assessment unavailable because `gentle-ai` is not installed in PATH.
+- L4 (2026-10-26): T2 remains pending: neither the production URL/viewport for the overlap nor authorized SSH destination/session and production diagnostic evidence were supplied. No remote action, push, or deployment performed.
