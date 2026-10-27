@@ -63,7 +63,7 @@ export function StickyNavigation() {
   };
 
   return (
-    <div className="hidden md:flex fixed right-fib-3 top-1/2 -translate-y-1/2 z-50 flex-col gap-fib-2 items-end mix-blend-difference">
+    <div className="hidden xl:flex fixed right-fib-3 top-1/2 -translate-y-1/2 z-50 flex-col gap-fib-2 items-end mix-blend-difference">
       <NavDot active={currentZone === "intro"} label="Inicio" onClick={() => scrollTo('hero')} />
       <NavDot active={currentZone === "companies"} label="Empresas" onClick={() => scrollTo('companies')} />
       <NavDot active={currentZone === "billing-start"} label="Facturar" onClick={() => scrollTo('billing-start')} />

@@ -18,7 +18,7 @@ export function HeroSection() {
     <section
       id="hero"
       ref={ref}
-      className="relative py-24 md:py-32 flex items-center justify-center overflow-hidden dark:bg-[var(--background)] transition-colors duration-500"
+      className="relative pb-24 pt-40 sm:pt-48 md:pb-32 md:pt-64 xl:pt-32 flex items-center justify-center overflow-hidden dark:bg-[var(--background)] transition-colors duration-500"
     >
       {/* Brand Logo - Top Left */}
       <motion.div 
