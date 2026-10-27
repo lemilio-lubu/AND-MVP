@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
+import Link from "next/link";
 import { 
   Warning, 
   CheckCircle, 
@@ -446,7 +447,12 @@ useEffect(() => {
                           className="mt-0.5 h-4 w-4 accent-emerald-600"
                           required
                         />
-                        <span>Acepto el tratamiento de mis datos para ser contactado por AND Local Ads.</span>
+                        <span>
+                            Acepto el tratamiento de mis datos para ser contactado por AND Local Ads. Consulta la{" "}
+                            <Link href="/politica-de-privacidad" target="_blank" rel="noopener noreferrer" className="text-emerald-700 underline dark:text-emerald-400">
+                                Política de Privacidad
+                            </Link>.
+                        </span>
                     </label>
                 </div>
             </form>

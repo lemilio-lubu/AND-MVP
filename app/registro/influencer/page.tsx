@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 import { VideoCamera, Envelope, InstagramLogo, TiktokLogo, User } from "@phosphor-icons/react";
 import { motion } from "framer-motion";
 import { InputGroup } from "@/app/components/ui/InputGroup";
@@ -74,7 +75,7 @@ export default function InfluencerRegistro() {
               onChange={setAccepted}
               theme="brand"
             >
-              Acepto los <span className="text-[var(--primary)] dark:text-[var(--accent)] hover:underline">Términos y Condiciones</span> y la <span className="text-[var(--primary)] dark:text-[var(--accent)] hover:underline">Política de Privacidad</span>.
+              Acepto los <span className="text-[var(--primary)] dark:text-[var(--accent)] hover:underline">Términos y Condiciones</span> y la <Link href="/politica-de-privacidad" target="_blank" rel="noopener noreferrer" className="text-[var(--primary)] dark:text-[var(--accent)] hover:underline">Política de Privacidad</Link>.
             </Checkbox>
 
             <GradientButton 

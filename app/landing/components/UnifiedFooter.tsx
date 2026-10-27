@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 export function UnifiedFooter() {
   return (
@@ -19,7 +20,7 @@ export function UnifiedFooter() {
 
         <div className="flex flex-col md:flex-row justify-center gap-fib-3 mb-fib-4">
           <a href="#" className="text-sm text-[var(--text-main)]/70 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Términos y Condiciones</a>
-          <a href="#" className="text-sm text-[var(--text-main)]/70 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Política de Privacidad</a>
+          <Link href="/politica-de-privacidad" className="text-sm text-[var(--text-main)]/70 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Política de Privacidad</Link>
           <a href="#" className="text-sm text-[var(--text-main)]/70 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Soporte Empresas</a>
           <a href="#" className="text-sm text-[var(--text-main)]/70 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors">Soporte Creadores</a>
         </div>
