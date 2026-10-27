@@ -18,6 +18,24 @@ jobs:
           node-version: '20'
           cache: 'npm'
 
+      - name: Verify production environment before cleanup
+        uses: appleboy/ssh-action@master
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.SSH_PRIVATE_KEY }}
+          script: |
+            set -e
+            test -f /home/ubuntu/app/.env.front
+            test -f /home/ubuntu/app/frontend/.env
+            for name in ZOHO_BIGIN_CLIENT_ID ZOHO_BIGIN_CLIENT_SECRET ZOHO_BIGIN_REFRESH_TOKEN; do
+              if ! grep -q "^${name}=." /home/ubuntu/app/.env.front && \
+                 ! grep -q "^${name}=." /home/ubuntu/app/frontend/.env; then
+                echo "Missing required production configuration: ${name}"
+                exit 1
+              fi
+            done
+
       # Limpiar espacio en EC2 ANTES de copiar
       - name: Free up disk space on EC2
         uses: appleboy/ssh-action@master
@@ -71,7 +89,7 @@ jobs:
             cd /home/ubuntu/app/frontend
 
             echo "Configurando variables de entorno..."
-            cp /home/ubuntu/app/.env.front .env
+            node scripts/prepare-production-env.mjs /home/ubuntu/app/.env.front .env
 
             echo "Instalando dependencias..."
             npm ci
