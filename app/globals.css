@@ -162,3 +162,32 @@ body {
 .text-glow-gold {
   text-shadow: 0 0 20px rgba(245, 158, 11, 0.5);
 }
+
+/* Figma Redesign Typography: ZT Nature */
+@font-face {
+  font-family: "ZT Nature";
+  src: url("/fonts/ZTNature-Thin.ttf") format("truetype");
+  font-weight: 100 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ZT Nature";
+  src: url("/fonts/ZTNature-Medium.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ZT Nature";
+  src: url("/fonts/ZTNature-Black.ttf") format("truetype");
+  font-weight: 800 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-zt-nature {
+  font-family: "ZT Nature", var(--font-montserrat), sans-serif;
+}
